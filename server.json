@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jvondev/ad-library-mcp",
+  "title": "Meta & Facebook Ad Library Scraper: Copy, EU Reach & Scores",
+  "description": "MCP server for Meta Ad Library search, ad copy, media URLs, and EU transparency data via Apify.",
+  "repository": {
+    "url": "https://github.com/jvondev/ad-library-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "ad-library-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Apify API token from Console -> Settings -> Integrations",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jvon--facebook-ads-scraper.apify.actor/mcp"
+    }
+  ]
+}

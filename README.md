@@ -1,6 +1,6 @@
 # ad-library-mcp
 
-MCP server for searching active Meta Ad Library ads, copy, media, and EU transparency data via Apify.
+MCP server for Meta Ad Library search, ad copy, media URLs, and EU transparency data via Apify.
 
 - Actor page & pricing: [jvon/facebook-ads-scraper](https://apify.com/jvon/facebook-ads-scraper)
 - Transport: Apify Standby HTTP with async run fallback
